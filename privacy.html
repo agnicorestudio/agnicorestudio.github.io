@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — VajraLock by AgniCore Studio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: #0B0E17; color: #E2E8F0; line-height: 1.7; }
+    header { background: #111625; border-bottom: 1px solid #1E293B; padding: 18px 20px; display: flex; justify-content: space-between; align-items: center; }
+    header a { color: #60A5FA; text-decoration: none; font-weight: 700; font-size: 14px; }
+    .container { max-width: 800px; margin: 0 auto; padding: 28px 18px; }
+    h1 { font-size: 24px; color: #FFFFFF; margin-bottom: 8px; }
+    .meta { font-size: 13px; color: #94A3B8; margin-bottom: 22px; background: #151A28; padding: 12px 16px; border-radius: 10px; border: 1px solid #1E293B; }
+    h2 { font-size: 18px; color: #60A5FA; margin: 22px 0 8px; }
+    p, li { font-size: 14.5px; color: #CBD5E1; margin-bottom: 10px; }
+    ul { padding-left: 20px; }
+    footer { text-align: center; padding: 24px; border-top: 1px solid #1E293B; color: #64748B; font-size: 13px; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div style="font-weight:800; color:#FFF;">AGNICORE <span style="color:#F59E0B;">STUDIO</span></div>
+    <a href="index.html">← Back to Home</a>
+  </header>
+
+  <div class="container">
+    <h1>Privacy Policy for VajraLock: App Lock &amp; Vault</h1>
+    <div class="meta">
+      <strong>Effective Date:</strong> December 30, 2026 &nbsp;|&nbsp;
+      <strong>Developer:</strong> AgniCore Studio &nbsp;|&nbsp;
+      <strong>Email:</strong> agnicorestudio.apps@gmail.com
+    </div>
+
+    <p><strong>AgniCore Studio</strong> ("we," "our," or "us") built the <strong>VajraLock: App Lock &amp; Vault</strong> (<code>com.vajralock.applock</code>) application as a commercial, ad-supported, and freemium mobile security app. This Privacy Policy explains how VajraLock handles user information and sensitive device permissions.</p>
+
+    <h2>1. 100% On-Device Privacy (No Personal Data Collection)</h2>
+    <ul>
+      <li>We <strong>do not</strong> collect, upload, store, or transmit your personal files, photos, videos, PINs, passwords, messages, or locked app lists to any external server or cloud.</li>
+      <li>All photos and videos moved into the <strong>VajraLock Vault</strong> remain encrypted and stored strictly on your device's local storage.</li>
+      <li>All <strong>Intruder Selfies</strong> captured after incorrect PIN attempts are saved exclusively in your device's private app storage and are never shared with anyone.</li>
+    </ul>
+
+    <h2>2. Sensitive Permissions &amp; How We Use Them</h2>
+    <ul>
+      <li><strong>AccessibilityService API (<code>BIND_ACCESSIBILITY_SERVICE</code>):</strong> Used exclusively to enable <strong>Anti-Uninstall Protection</strong> (preventing unauthorized users from opening Android Settings or Package Installer to force-stop or uninstall VajraLock without your PIN or Fingerprint) and to assist in detecting locked app launches reliably. VajraLock <strong>does not</strong> use the AccessibilityService API to read screen text for data collection, record audio, change user settings without permission, or bypass Android privacy controls.</li>
+      <li><strong>Usage Access (<code>PACKAGE_USAGE_STATS</code>):</strong> Used strictly to detect when a user-selected locked application is opened in the foreground so VajraLock can display the lock screen.</li>
+      <li><strong>Query All Packages (<code>QUERY_ALL_PACKAGES</code>):</strong> Used solely to display the list of installed apps so you can choose which apps to lock and to scan installed packages locally for unverified APKs in the <strong>Security &amp; Spyware Scan</strong> feature.</li>
+      <li><strong>Camera (<code>CAMERA</code>):</strong> Used exclusively for the <strong>Intruder Selfie</strong> feature to capture a front-camera photo when someone enters an incorrect PIN multiple times.</li>
+      <li><strong>Notification Listener (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>):</strong> Used strictly when enabled by Pro users for the <strong>Auto-Scan Scam &amp; Phishing Shield</strong> to inspect incoming notification links locally on the device and warn you of potential phishing URLs. Notification content is processed in real time on your phone and is never stored on external servers.</li>
+      <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>) &amp; Biometrics (<code>USE_BIOMETRIC</code>):</strong> Used to display the lock overlay and verify your identity using your device's fingerprint or biometric sensor.</li>
+    </ul>
+
+    <h2>3. Third-Party Services (Ads &amp; Subscriptions)</h2>
+    <ul>
+      <li><strong>Google AdMob:</strong> Displays advertisements to free-tier users. AdMob may collect non-personal device identifiers (such as the Android Advertising ID) to serve relevant ads in accordance with Google's Privacy Policy.</li>
+      <li><strong>Google Play Billing:</strong> Processes Pro subscription payments securely via Google Play. We do not have access to your credit card, UPI PIN, or banking credentials.</li>
+    </ul>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <p>You can delete any photo or video from the Vault or clear Intruder Selfies directly inside the app at any time. Uninstalling VajraLock removes the app's local preferences and cached records. <em>(Note: Please export or unhide any files from the Vault before uninstalling the app so they are not permanently lost.)</em></p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>VajraLock is not intended for children under the age of 13, and we do not knowingly collect any personal information from children.</p>
+
+    <h2>6. Contact Us</h2>
+    <p>If you have any questions, feedback, or support requests regarding this Privacy Policy or VajraLock, please contact <strong>AgniCore Studio</strong> at: <a href="mailto:agnicorestudio.apps@gmail.com" style="color:#60A5FA;">agnicorestudio.apps@gmail.com</a></p>
+  </div>
+
+  <footer>
+    © 2026 AgniCore Studio. All rights reserved.
+  </footer>
+</body>
+</html>
